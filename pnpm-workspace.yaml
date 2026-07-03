@@ -1,0 +1,5 @@
+allowBuilds:
+  esbuild: true
+# overrides:
+#   '@tanstack/react-router': file:../local-tgz/tanstack-react-router-1.170.17.tgz
+#   '@tanstack/router-core': file:../local-tgz/tanstack-router-core-1.171.14.tgz
